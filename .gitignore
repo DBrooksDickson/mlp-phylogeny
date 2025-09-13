@@ -1,0 +1,31 @@
+# Data & results (do not push big raw files)
+data/raw/
+results/
+*.fastq
+*.fq
+*.fasta
+*.fa
+*.fna
+*.sam
+*.bam
+*.vcf
+*.vcf.gz
+*.bcf
+*.tree
+*.aln
+*.phy
+*.gbk
+*.gbff
+*.sqlite
+*.db
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.pyc
+
+# Conda envs and caches
+.conda/
+envs/
