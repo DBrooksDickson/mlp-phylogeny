@@ -4,7 +4,7 @@ Bioinformatic pipeline and resources for MbtH-like protein (MLP) phylogeny and A
 
 ## Quickstart
 1. Clone repo:
-git clone https://github.com/dbdickson/mlp-phylogeny.git
+git clone https://github.com/DBrooksDickson/mlp-phylogeny.git
 
 2. Run tests (see `.github/workflows/ci.yml`).
 
